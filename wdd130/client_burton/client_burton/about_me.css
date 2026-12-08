@@ -1,0 +1,17 @@
+nav{
+    text-align: left;
+}
+img{
+    max-width: 100px;
+    max-height: 100px;
+}
+.blender{
+    max-width: 500px;
+    max-height: 500px;
+}
+h1{
+    font-size: 25px;
+}
+body{
+    background-color: #51E5FF;
+}
